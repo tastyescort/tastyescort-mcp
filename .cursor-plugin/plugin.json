@@ -1,0 +1,14 @@
+{
+  "name": "tastyescort",
+  "version": "1.0.0",
+  "description": "Search TastyEscort, a directory of verified adult escorts in Germany, by city, weekday, language, age and rate. Read-only MCP server and skill, no key needed.",
+  "author": {
+    "name": "TastyEscort",
+    "email": "hello@tastyescort.com"
+  },
+  "homepage": "https://www.tastyescort.com/en/",
+  "repository": "https://github.com/tastyescort/tastyescort-mcp",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": ["mcp", "search", "directory", "germany"]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tastyescort": {
+      "type": "http",
+      "url": "https://www.tastyescort.com/mcp"
+    }
+  }
+}
